@@ -1,0 +1,101 @@
+# -------------------------------
+# Node.js / Express backend
+# -------------------------------
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+package-lock.json
+.env
+.env.*
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# Build / dist
+dist/
+build/
+.tmp/
+.cache/
+
+# Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+pnpm-debug.log*
+lerna-debug.log*
+.log/
+
+# Coverage
+coverage/
+*.lcov
+
+# Runtime data
+pids
+*.pid
+*.seed
+*.pid.lock
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Editor directories and files
+.vscode/
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# -------------------------------
+# React frontend
+# -------------------------------
+frontend/node_modules/
+frontend/.env
+frontend/.env.local
+frontend/.env.development.local
+frontend/.env.test.local
+frontend/.env.production.local
+frontend/build/
+frontend/.cache/
+frontend/coverage/
+frontend/dist/
+
+# -------------------------------
+# Backend (Express / API)
+# -------------------------------
+backend/node_modules/
+backend/.env
+backend/.env.local
+backend/.env.development.local
+backend/.env.test.local
+backend/.env.production.local
+backend/logs/
+backend/coverage/
+backend/dist/
+backend/tmp/
+backend/uploads/
+backend/.cache/
+
+# -------------------------------
+# Miscellaneous
+# -------------------------------
+*.tgz
+*.tar.gz
+*.zip
+*.7z
+*.bak
+*.old
+*.orig
+
+# Local environment and secrets
+.envrc
+secrets.json
+firebase.json
+serviceAccountKey.json
+config.json
